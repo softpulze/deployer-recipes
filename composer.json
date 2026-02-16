@@ -32,11 +32,6 @@
     "autoload": {
         "files": []
     },
-    "autoload-dev": {
-        "psr-4": {
-            "Softpulze\\DeployerRecipes\\Tests\\": "tests/"
-        }
-    },
     "minimum-stability": "stable",
     "prefer-stable": true,
     "config": {
