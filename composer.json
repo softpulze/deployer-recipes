@@ -1,0 +1,53 @@
+{
+    "name": "softpulze/deployer-recipes",
+    "description": "Reusable Deployer Recipes.",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Ashok Barua",
+            "email": "ashokbaruaakas@gmail.com",
+            "homepage": "https://ashokbaruaakas.github.io"
+        }
+    ],
+    "homepage": "https://github.com/softpulze/deployer-recipes",
+    "support": {
+        "issues": "https://github.com/softpulze/deployer-recipes/issues",
+        "source": "https://github.com/softpulze/deployer-recipes"
+    },
+    "keywords": [
+        "deployer",
+        "deployment",
+        "laravel",
+        "inertia",
+        "php",
+        "recipes",
+        "automation",
+        "devops"
+    ],
+    "require": {
+        "php": "^8.1 || ^8.2 || ^8.3",
+        "deployer/deployer": "^7.0 || ^8.0"
+    },
+    "autoload": {
+        "files": []
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Softpulze\\DeployerRecipes\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "composer/installers": true
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "1.x-dev"
+        }
+    }
+}
